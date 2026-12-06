@@ -66,6 +66,15 @@ h2 em { color: var(--taupe); font-weight: 400; }
 .footer-monogram { font-size: 23px; }
 .site-footer p { margin: 9px 0 14px; font: italic 17px var(--serif); }
 .site-footer small { color: var(--muted); font-size: 9px; letter-spacing: .12em; }
+.inner-header { position: relative; color: var(--ink); background: var(--ivory); }
+.inner-header .menu-toggle span { background: var(--ink); }
+.subpage { min-height: 68vh; padding: 150px 24px 100px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.subpage .eyebrow { color: var(--taupe); margin-bottom: 22px; }
+.subpage h1 { max-width: 900px; margin: 0; font: 400 clamp(48px, 8vw, 82px)/1 var(--serif); }
+.subpage .ornament { color: var(--taupe); margin: 28px 0; }
+.subpage .ornament i { background: var(--line); }
+.subpage > p:not(.eyebrow) { max-width: 500px; color: var(--muted); font-size: 14px; line-height: 1.9; }
+.back-link { margin-top: 30px; color: var(--taupe); text-decoration: none; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
 @media (max-width: 650px) {
   .site-header { height: 70px; padding: 0 22px; }
   .hero { min-height: 690px; height: 92svh; }
@@ -75,5 +84,6 @@ h2 em { color: var(--taupe); font-weight: 400; }
   .details-band { grid-template-columns: 1fr; padding: 28px 30px; }
   .details-band > div { border-right: 0; border-bottom: 1px solid var(--line); padding: 24px 10px; }
   .details-band > div:last-child { border-bottom: 0; }
+  .subpage { min-height: 65vh; padding: 115px 24px 75px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
